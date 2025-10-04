@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Fast, responsive, SEO-friendly websites and e-commerce by Mohamed Khalifa (WordPress, React, Tailwind, Elementor).">
+  <meta name="author" content="Mohamed Khalifa">
+  <title>Mohamed Khalifa — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png"/>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="logo">MK</div>
+        <div class="brand-text">
+          <strong>Mohamed Khalifa</strong>
+          <span>Web Developer</span>
+        </div>
+      </a>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Menu" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="navList">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-btn" aria-label="Toggle theme" onclick="toggleTheme()">
+        <svg width="18" height="18" viewBox="0 0 24 24" class="icon-sun"><circle cx="12" cy="12" r="4"/><g stroke-linecap="round"><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/><line x1="4.22" y1="4.22" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.78" y2="19.78"/><line x1="4.22" y1="19.78" x2="6.34" y2="17.66"/><line x1="17.66" y1="6.34" x2="19.78" y2="4.22"/></g></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="container pad-block">
+    <section class="hero fade-in">
+      <div class="hero-text">
+        <span class="pill">Available for freelance & remote</span>
+        <h1>I build fast, modern websites that convert</h1>
+        <p>From corporate websites and landing pages to e‑commerce storefronts, I deliver pixel‑perfect UI, clean code, and performance.</p>
+        <div class="actions">
+          <a class="btn" href="https://wa.me/966532719336" target="_blank" rel="noreferrer">Start a Project</a>
+          <a class="btn outline" href="projects.html">View Projects</a>
+        </div>
+        <ul class="skills">
+          <li>WordPress</li><li>Elementor</li><li>WooCommerce</li><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Tailwind</li>
+        </ul>
+      </div>
+      <div class="hero-media float-up">
+        <img src="assets/img/profile-img.png" alt="Mohamed Khalifa" />
+      </div>
+    </section>
+
+    <section class="cards grid-3">
+      <article class="card hover-up">
+        <h3>Business Websites</h3>
+        <p>Modern, responsive, bilingual company sites with SEO.</p>
+      </article>
+      <article class="card hover-up">
+        <h3>E‑commerce</h3>
+        <p>WooCommerce, Salla, Shopify builds with payment & shipping.</p>
+      </article>
+      <article class="card hover-up">
+        <h3>Landing Pages</h3>
+        <p>High‑converting pages with analytics & A/B testing.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container grid-3">
+      <div>
+        <h4>About</h4>
+        <p>Front‑end & WordPress developer building fast, SEO‑friendly websites and e‑commerce stores. Elementor, WooCommerce, React, Tailwind.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="list">
+          <li><a href="mailto:mmd1790@gmail.com">mmd1790@gmail.com</a></li>
+          <li><a href="https://wa.me/966532719336" target="_blank" rel="noreferrer">+966 532 719 336</a></li>
+          <li>Riyadh & Cairo · Serving KSA & GCC</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <p>
+          <a href="https://github.com/mgkh286" target="_blank" rel="noreferrer">GitHub</a> ·
+          <a href="https://mohamedkhalifa.netlify.app/" target="_blank" rel="noreferrer">Resume</a>
+        </p>
+      </div>
+    </div>
+    <div class="copyright">© Mohamed Khalifa 2025</div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
